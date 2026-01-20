@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Aplicación Corporativa – Parte 2</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="lang-container">
+  <select class="lang-select" id="langSelect">
+    <option value="es">ES</option>
+    <option value="en">EN</option>
+  </select>
+</div>
+
+<div class="app-container">
+  <div class="form-wrapper">
+    <div class="progress-bar"><div class="progress" id="progress"></div></div>
+    <form id="app">
+
+       <!-- ================= STEP 6 ================= -->
+      <div class="form-step" id="step6">
+        <h2 data-es="Contactos de Emergencia" data-en="Emergency Contacts">Contactos de Emergencia</h2>
+        <div class="score-bar"><div class="score-fill" id="score7"></div></div>
+        <p class="step-desc" data-es="Proporcione información de contactos en caso de emergencia durante el periodo de trabajo."
+           data-en="Provide emergency contact information for the duration of work.">
+          Proporcione información de contactos en caso de emergencia durante el periodo de trabajo.
+        </p>
+
+        <label data-es="Nombre completo del contacto" data-en="Full Name of Contact">Nombre completo del contacto</label>
+        <input type="text" name="emergencyName" placeholder="Ej: María López" required>
+
+        <label data-es="Teléfono de contacto" data-en="Contact Phone">Teléfono de contacto</label>
+        <input type="tel" name="emergencyPhone" placeholder="+1 555 555 5555" required>
+
+        <label data-es="Relación con el contacto" data-en="Relationship with Contact">Relación con el contacto</label>
+        <input type="text" name="emergencyRelation" placeholder="Ej: Padre, Hermano, Amigo" required>
+
+        <label data-es="Segundo contacto opcional" data-en="Second Contact (optional)">Segundo contacto opcional</label>
+        <input type="text" name="secondEmergencyName" placeholder="Nombre completo">
+
+        <label data-es="Teléfono del segundo contacto" data-en="Second Contact Phone">Teléfono del segundo contacto</label>
+        <input type="tel" name="secondEmergencyPhone" placeholder="+1 555 555 5555">
+
+        <div class="btns">
+          <button type="button" class="prev" data-step="6">Anterior</button>
+          <button type="button" class="next" data-step="8">Continuar</button>
+        </div>
+      </div>
+
+      <!-- ================= STEP 7 ================= -->
+      <div class="form-step" id="step8">
+        <h2 data-es="Preferencias de Trabajo y Horario" data-en="Work Preferences & Schedule">Preferencias de Trabajo y Horario</h2>
+        <div class="score-bar"><div class="score-fill" id="score8"></div></div>
+        <p class="step-desc" data-es="Indique horarios preferidos, restricciones y disponibilidad para asignaciones."
+           data-en="Indicate preferred work hours, restrictions, and availability for assignments.">
+          Indique horarios preferidos, restricciones y disponibilidad para asignaciones.
+        </p>
+
+        <label data-es="Horario preferido" data-en="Preferred Schedule">Horario preferido</label>
+        <select name="preferredSchedule" required>
+          <option value="">Seleccione</option>
+          <option>Turno mañana / Morning shift</option>
+          <option>Turno noche / Night shift</option>
+          <option>Flexible / Flexible</option>
+        </select>
+
+        <label data-es="Restricciones horarias" data-en="Schedule Restrictions">Restricciones horarias</label>
+        <textarea name="scheduleRestrictions" placeholder="Ej: No puedo trabajar fines de semana, sólo lunes a viernes, etc."></textarea>
+
+        <label data-es="Disponibilidad para horas extra" data-en="Overtime Availability">Disponibilidad para horas extra</label>
+        <select name="overtime" required>
+          <option value="">Seleccione</option>
+          <option>Sí / Yes</option>
+          <option>No / No</option>
+        </select>
+
+        <div class="btns">
+          <button type="button" class="prev" data-step="7">Anterior</button>
+          <button type="button" class="next" data-step="9">Continuar</button>
+        </div>
+      </div>
+
+      <!-- ================= STEP 8 ================= -->
+      <div class="form-step" id="step9">
+        <h2 data-es="Herramientas y Equipamiento" data-en="Tools & Equipment">Herramientas y Equipamiento</h2>
+        <div class="score-bar"><div class="score-fill" id="score9"></div></div>
+        <p class="step-desc" data-es="Indique qué equipo propio trae, herramientas adicionales o necesidades de la empresa."
+           data-en="Indicate which personal equipment you bring, additional tools, or company-provided requirements.">
+          Indique qué equipo propio trae, herramientas adicionales o necesidades de la empresa.
+        </p>
+
+        <label data-es="Trae equipo de seguridad" data-en="Bringing own safety gear?">Trae equipo de seguridad</label>
+        <select name="ownGear" required>
+          <option value="">Seleccione</option>
+          <option>Sí / Yes</option>
+          <option>No / No</option>
+        </select>
+
+        <label data-es="Herramientas adicionales que puede aportar" data-en="Additional tools you can bring">Herramientas adicionales que puede aportar</label>
+        <textarea name="extraTools" placeholder="Ej: Multiherramienta, guantes, casco, linterna"></textarea>
+
+        <label data-es="Necesita que la empresa proporcione equipo" data-en="Need company-provided equipment?">Necesita que la empresa proporcione equipo</label>
+        <select name="needCompanyGear" required>
+          <option value="">Seleccione</option>
+          <option>Sí / Yes</option>
+          <option>No / No</option>
+        </select>
+
+        <div class="btns">
+          <button type="button" class="prev" data-step="8">Anterior</button>
+          <button type="button" class="next" data-step="10">Continuar</button>
+        </div>
+      </div>
+
+      <!-- ================= STEP 9 ================= -->
+      <div class="form-step" id="step10">
+        <h2 data-es="Revisión Final y Enviar Solicitud" data-en="Final Review & Submit">Revisión Final y Envío</h2>
+        <div class="score-bar"><div class="score-fill" id="score10"></div></div>
+        <p class="step-desc" data-es="Revise toda la información ingresada antes de enviar la solicitud. Una vez enviado, recibirá confirmación por correo."
+           data-en="Review all entered information before submitting. Once submitted, you will receive confirmation by email.">
+          Revise toda la información ingresada antes de enviar la solicitud. Una vez enviado, recibirá confirmación por correo.
+        </p>
+
+        <label data-es="Comentarios adicionales" data-en="Additional Comments">Comentarios adicionales</label>
+        <textarea name="finalComments" placeholder="Si tiene algo que añadir, escríbalo aquí"></textarea>
+
+        <div class="btns">
+          <button type="button" class="prev" data-step="9">Anterior</button>
+          <button type="submit">Enviar Solicitud</button>
+        </div>
+      </div>
+
+    </form>
+
+    <div class="footer">
+      <span>©️ 2026 SunPower Corporation. Todos los derechos reservados.</span>
+    </div>
+
+<!-- ===== PREMIUM FINISH OVERLAY ===== -->
+<div class="finish-overlay" id="finishOverlay" aria-hidden="true">
+  <canvas id="celebrationCanvas"></canvas>
+
+  <div class="finish-card" role="dialog" aria-modal="true" aria-labelledby="finishTitle">
+    <div class="finish-badge">✅</div>
+
+    <h3 id="finishTitle"
+        data-es="¡Aplicación enviada con éxito!"
+        data-en="Application submitted successfully!">
+      ¡Aplicación enviada con éxito!
+    </h3>
+
+    <p class="finish-text"
+       data-es="Tu solicitud fue registrada. Contacta a tu reclutador para recibir las siguientes instrucciones y próximos pasos."
+       data-en="Your application has been received. Please contact your recruiter for next steps and instructions.">
+      Tu solicitud fue registrada. Contacta a tu reclutador para recibir las siguientes instrucciones y próximos pasos.
+    </p>
+
+    <div class="finish-consent">
+      <label class="finish-check">
+        <input type="checkbox" id="consentContact" />
+        <span
+          data-es="Acepto ser contactado(a) usando la información proporcionada (correo/teléfono)."
+          data-en="I consent to be contacted using the information provided (email/phone).">
+          Acepto ser contactado(a) usando la información proporcionada (correo/teléfono).
+        </span>
+      </label>
+
+      <label class="finish-check">
+        <input type="checkbox" id="consentUpdates" />
+        <span
+          data-es="Acepto recibir actualizaciones del proceso (opcional)."
+          data-en="I agree to receive process updates (optional).">
+          Acepto recibir actualizaciones del proceso (opcional).
+        </span>
+      </label>
+    </div>
+
+    <div class="finish-actions">
+      <button type="button" class="finish-btn" id="finishCloseBtn" disabled
+              data-es="Finalizar"
+              data-en="Finish">
+        Finalizar
+      </button>
+    </div>
+
+    <div class="finish-foot"
+         data-es="SunPower Corporation • Proceso de Reclutamiento"
+         data-en="SunPower Corporation • Recruiting Process">
+      SunPower Corporation • Proceso de Reclutamiento
+    </div>
+  </div>
+</div>
+
+  </div>
+</div>
+
+<script src="script.js" defer></script>
+</body>
+</html>
